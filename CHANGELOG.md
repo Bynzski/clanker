@@ -6,6 +6,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+## [0.13.1] - 2026-12-15
+
+This release includes a Linux x64 AppImage only. No Windows build was produced for this tag.
+
 ### Changed
 
 - Building from source now requires Node.js 22.22.2 or newer on 22.x, 24.15 or newer on 24.x, or 26+ for native module builds.
@@ -498,7 +502,8 @@ Initial public release.
 
 - macOS and Windows packaging targets are configured but not produced or tested in this release.
 
-[Unreleased]: https://github.com/Bynzski/clanker/compare/v0.13.0...HEAD
+[Unreleased]: https://github.com/Bynzski/clanker/compare/v0.13.1...HEAD
+[0.13.1]: https://github.com/Bynzski/clanker/compare/v0.13.0...v0.13.1
 [0.13.0]: https://github.com/Bynzski/clanker/compare/v0.12.0...v0.13.0
 [0.12.0]: https://github.com/Bynzski/clanker/compare/v0.11.0...v0.12.0
 [0.11.0]: https://github.com/Bynzski/clanker/compare/v0.10.0...v0.11.0
