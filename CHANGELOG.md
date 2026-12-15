@@ -6,6 +6,14 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 
 ## [Unreleased]
 
+### Changed
+
+- Building from source now requires Node.js 22.22.2 or newer on 22.x, 24.15 or newer on 24.x, or 26+ for native module builds.
+
+### Security
+
+- Updated cross-spawn to address Windows batch command injection and tar to address archive extraction vulnerabilities in build tooling.
+
 ## [0.13.0] - 2026-10-31
 
 ### Added

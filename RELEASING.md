@@ -47,7 +47,7 @@ Linux-only releases are allowed at any semantic version when the artifact scope 
 
 ### 3. Build the Windows artifacts (Windows host, full releases only)
 
-1. Check out the release commit from `main` on a Windows 10/11 machine with Git for Windows, Node.js 22+, and npm 10+ installed.
+1. Check out the release commit from `main` on a Windows 10/11 machine with Git for Windows, a supported Node.js version (see README), and npm 10+ installed.
 2. Run `npm ci`. During the packaging step below, `electron-builder` triggers `@electron/rebuild` for `node-pty` against the Electron ABI.
 3. Run `npm run build:dist`. Two artifacts land in `release/`:
    - `Clanker Grid Setup X.Y.Z.exe` — NSIS installer
