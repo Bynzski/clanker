@@ -57,7 +57,7 @@ npm exec -- electron-rebuild -f -w node-pty
 npm run dev
 ```
 
-Requires **Node.js 22.12+** and **npm 10+**.
+Requires **Node.js 22.22.2+ on 22.x, 24.15+ on 24.x, or 26+** and **npm 10+**.
 
 **Windows contributors:** install **Git for Windows**. Husky pre-commit hooks execute through the `sh` that ships with Git for Windows. Before the first development launch, run `npm exec -- electron --version` to download the Electron runtime, then `npm exec -- electron-rebuild -f -w node-pty` to build the terminal module for its ABI.
 

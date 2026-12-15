@@ -45,7 +45,7 @@ npm exec -- electron-rebuild -f -w node-pty
 npm run dev
 ```
 
-Requires Node.js 22.12+ and npm 10+. On Windows, also install **Git for Windows** so husky pre-commit hooks can execute.
+Requires Node.js 22.22.2+ on 22.x, 24.15+ on 24.x, or 26+ and npm 10+. On Windows, also install **Git for Windows** so husky pre-commit hooks can execute.
 
 ## First Launch
 

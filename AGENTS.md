@@ -5,7 +5,7 @@
 - **TypeScript:** 6.0.2
 - **Electron:** 43.8.6
 - **React:** 19.2.4
-- **Node.js:** 22.12+ (required by current Vite/Electron rebuild tooling)
+- **Node.js:** 22.22.2+ on 22.x, 24.15+ on 24.x, or 26+ (required by current Vite/Electron rebuild tooling)
 - **npm:** 10+
 
 ## Task Completion Requirements
